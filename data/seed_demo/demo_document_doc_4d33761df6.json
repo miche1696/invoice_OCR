@@ -1,0 +1,4399 @@
+{
+  "document_id": "doc_4d33761df6",
+  "filename": "what-is-OCR-for-AP.png",
+  "mime_type": "image/png",
+  "source_file": "what-is-OCR-for-AP.png",
+  "status": "EXPORTED",
+  "revision": 2,
+  "latest_export_version": 1,
+  "extraction_result": {
+    "document_id": "doc_4d33761df6",
+    "document_type": {
+      "label": "SupplierInvoice",
+      "confidence": 0.9
+    },
+    "supplier": {
+      "address": {
+        "value": "1030 Wall Park,\nSavannah, GA 72201",
+        "confidence": 0.637518584728241,
+        "source": {
+          "page": 1,
+          "bbox": [
+            0.042016807943582535,
+            0.0926365777850151,
+            0.22521009668707848,
+            0.04394299536943436
+          ]
+        },
+        "normalized": null,
+        "derived": false
+      },
+      "name": {
+        "value": "Olive",
+        "confidence": 0.17303021252155304,
+        "source": {
+          "page": 1,
+          "bbox": [
+            0.03025210089981556,
+            0.022565320134162903,
+            0.1831932794302702,
+            0.03800475224852562
+          ]
+        },
+        "normalized": null,
+        "derived": false
+      },
+      "vat_id": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "tax_id": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "iban": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      }
+    },
+    "invoice": {
+      "number": {
+        "value": "2205912",
+        "confidence": 0.9764352440834045,
+        "source": {
+          "page": 1,
+          "bbox": [
+            0.7277311086654663,
+            0.26603326201438904,
+            0.09411764144897461,
+            0.017814725637435913
+          ]
+        },
+        "normalized": null,
+        "derived": false
+      },
+      "date": {
+        "value": "2023-03-12",
+        "confidence": 0.9644920825958252,
+        "source": {
+          "page": 1,
+          "bbox": [
+            0.7210084199905396,
+            0.02850356325507164,
+            0.10084033012390137,
+            0.024940617382526398
+          ]
+        },
+        "normalized": "2023-12-03",
+        "derived": false
+      },
+      "currency": {
+        "value": "EUR",
+        "confidence": 0.5,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "po_number": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "payment_terms": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "customer_entity": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      }
+    },
+    "totals": {
+      "vat_breakdown": [],
+      "gross_amount": {
+        "value": 97.25,
+        "confidence": 0.9855726361274719,
+        "source": {
+          "page": 1,
+          "bbox": [
+            0.8991596698760986,
+            0.5914489030838013,
+            0.05882352590560913,
+            0.015439450740814209
+          ]
+        },
+        "normalized": 97.25,
+        "derived": false
+      },
+      "net_amount": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      },
+      "vat_amount": {
+        "value": null,
+        "confidence": null,
+        "source": null,
+        "normalized": null,
+        "derived": false
+      }
+    },
+    "line_items": [
+      {
+        "quantity": {
+          "value": 1.0,
+          "confidence": 0.9824987649917603,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.4924369752407074,
+              0.42399048805236816,
+              0.040336161851882935,
+              0.020190030336380005
+            ]
+          },
+          "normalized": 1.0,
+          "derived": false
+        },
+        "unit_price": {
+          "value": 28.71,
+          "confidence": 0.9345573782920837,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.6554622054100037,
+              0.42399048805236816,
+              0.05378150939941406,
+              0.020190030336380005
+            ]
+          },
+          "normalized": 28.71,
+          "derived": false
+        },
+        "line_net_amount": {
+          "value": 28.71,
+          "confidence": 0.9327569603919983,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.8941176533699036,
+              0.42636579275131226,
+              0.05882352590560913,
+              0.016627073287963867
+            ]
+          },
+          "normalized": 28.71,
+          "derived": false
+        },
+        "description": {
+          "value": "Fuel Recharge",
+          "confidence": 0.7034475207328796,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.21512605249881744,
+              0.4228028357028961,
+              0.16302521526813507,
+              0.02494063973426819
+            ]
+          },
+          "normalized": null,
+          "derived": false
+        },
+        "line_no": 1,
+        "item_code": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "uom": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "vat_rate": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "delivery_note_ref": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        }
+      },
+      {
+        "description": {
+          "value": "Soda cans",
+          "confidence": 0.4056850075721741,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.2201680690050125,
+              0.45961993932724,
+              0.11596639454364777,
+              0.02494063973426819
+            ]
+          },
+          "normalized": null,
+          "derived": false
+        },
+        "quantity": {
+          "value": 1.0,
+          "confidence": 0.978909969329834,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.4941176474094391,
+              0.4619952440261841,
+              0.040336161851882935,
+              0.01900237798690796
+            ]
+          },
+          "normalized": 1.0,
+          "derived": false
+        },
+        "unit_price": {
+          "value": 2.0,
+          "confidence": 0.933392345905304,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.653781533241272,
+              0.4619952440261841,
+              0.045378148555755615,
+              0.016627073287963867
+            ]
+          },
+          "normalized": 2.0,
+          "derived": false
+        },
+        "line_net_amount": {
+          "value": 12.0,
+          "confidence": 0.9199089407920837,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.9008403420448303,
+              0.46318289637565613,
+              0.05714285373687744,
+              0.015439420938491821
+            ]
+          },
+          "normalized": 12.0,
+          "derived": false
+        },
+        "line_no": 2,
+        "item_code": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "uom": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "vat_rate": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "delivery_note_ref": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        }
+      },
+      {
+        "description": {
+          "value": "Oil refill",
+          "confidence": 0.5504608750343323,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.2218487411737442,
+              0.49643704295158386,
+              0.08067227900028229,
+              0.019002407789230347
+            ]
+          },
+          "normalized": null,
+          "derived": false
+        },
+        "quantity": {
+          "value": 1.0,
+          "confidence": 0.9794049263000488,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.4924369752407074,
+              0.4952494204044342,
+              0.042016834020614624,
+              0.020190030336380005
+            ]
+          },
+          "normalized": 1.0,
+          "derived": false
+        },
+        "unit_price": {
+          "value": 34.51,
+          "confidence": 0.9312464594841003,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.6521008610725403,
+              0.49881234765052795,
+              0.06218487024307251,
+              0.015439420938491821
+            ]
+          },
+          "normalized": 34.51,
+          "derived": false
+        },
+        "line_net_amount": {
+          "value": 34.51,
+          "confidence": 0.8930105566978455,
+          "source": {
+            "page": 1,
+            "bbox": [
+              0.902521014213562,
+              0.49881234765052795,
+              0.05714285373687744,
+              0.016627103090286255
+            ]
+          },
+          "normalized": 34.51,
+          "derived": false
+        },
+        "line_no": 3,
+        "item_code": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "uom": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "vat_rate": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        },
+        "delivery_note_ref": {
+          "value": null,
+          "confidence": null,
+          "source": null,
+          "normalized": null,
+          "derived": false
+        }
+      }
+    ],
+    "model_info": {
+      "provider": "google_docai",
+      "version": "invoice_processor_v1"
+    },
+    "timestamps": {
+      "received_at": "2026-02-16T16:46:47.737762+00:00",
+      "processed_at": "2026-02-16T16:46:47.737762+00:00"
+    },
+    "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+    "validation": {
+      "status": "REVIEW",
+      "findings": [
+        {
+          "severity": "ERROR",
+          "code": "MISSING_REQUIRED",
+          "field": "totals.net_amount",
+          "message": "Required field missing",
+          "evidence": {},
+          "suggestion": "Fill this field before export"
+        },
+        {
+          "severity": "ERROR",
+          "code": "MISSING_REQUIRED",
+          "field": "totals.vat_amount",
+          "message": "Required field missing",
+          "evidence": {},
+          "suggestion": "Fill this field before export"
+        },
+        {
+          "severity": "WARNING",
+          "code": "TOTALS_MISMATCH_LINES_NET",
+          "field": "totals.net_amount",
+          "message": "Sum of line net amounts does not match net total",
+          "evidence": {
+            "line_sum": 75.22,
+            "net_amount": 0.0
+          },
+          "suggestion": "Use auto-fix totals or correct line values"
+        },
+        {
+          "severity": "ERROR",
+          "code": "TOTALS_MISMATCH_GROSS",
+          "field": "totals.gross_amount",
+          "message": "net_amount + vat_amount does not match gross_amount",
+          "evidence": {
+            "net_plus_vat": 0.0,
+            "gross_amount": 97.25
+          },
+          "suggestion": "Correct totals before export or override with reason"
+        },
+        {
+          "severity": "WARNING",
+          "code": "PO_NOT_FOUND",
+          "field": "invoice.po_number",
+          "message": "PO number missing on invoice",
+          "evidence": {},
+          "suggestion": "Enter PO number or continue with override"
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "supplier.address",
+          "message": "Field confidence below threshold",
+          "evidence": {
+            "confidence": 0.637518584728241,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "supplier.name",
+          "message": "Field confidence below threshold",
+          "evidence": {
+            "confidence": 0.17303021252155304,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "invoice.currency",
+          "message": "Field confidence below threshold",
+          "evidence": {
+            "confidence": 0.5,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "line_items[1].description",
+          "message": "Line field confidence below threshold",
+          "evidence": {
+            "confidence": 0.7034475207328796,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "line_items[2].description",
+          "message": "Line field confidence below threshold",
+          "evidence": {
+            "confidence": 0.4056850075721741,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        },
+        {
+          "severity": "WARNING",
+          "code": "LOW_CONFIDENCE",
+          "field": "line_items[3].description",
+          "message": "Line field confidence below threshold",
+          "evidence": {
+            "confidence": 0.5504608750343323,
+            "threshold": 0.8
+          },
+          "suggestion": null
+        }
+      ],
+      "matching": {
+        "matched_lines": [],
+        "unmatched_invoice_lines": [],
+        "unmatched_po_lines": [],
+        "match_score": 0
+      },
+      "metrics": {
+        "line_sum": 75.22,
+        "net_amount": 0.0,
+        "vat_amount": 0.0,
+        "gross_amount": 97.25
+      }
+    }
+  },
+  "validation_result": {
+    "status": "REVIEW",
+    "findings": [
+      {
+        "severity": "ERROR",
+        "code": "MISSING_REQUIRED",
+        "field": "totals.net_amount",
+        "message": "Required field missing",
+        "evidence": {},
+        "suggestion": "Fill this field before export"
+      },
+      {
+        "severity": "ERROR",
+        "code": "MISSING_REQUIRED",
+        "field": "totals.vat_amount",
+        "message": "Required field missing",
+        "evidence": {},
+        "suggestion": "Fill this field before export"
+      },
+      {
+        "severity": "WARNING",
+        "code": "TOTALS_MISMATCH_LINES_NET",
+        "field": "totals.net_amount",
+        "message": "Sum of line net amounts does not match net total",
+        "evidence": {
+          "line_sum": 75.22,
+          "net_amount": 0.0
+        },
+        "suggestion": "Use auto-fix totals or correct line values"
+      },
+      {
+        "severity": "ERROR",
+        "code": "TOTALS_MISMATCH_GROSS",
+        "field": "totals.gross_amount",
+        "message": "net_amount + vat_amount does not match gross_amount",
+        "evidence": {
+          "net_plus_vat": 0.0,
+          "gross_amount": 97.25
+        },
+        "suggestion": "Correct totals before export or override with reason"
+      },
+      {
+        "severity": "WARNING",
+        "code": "PO_NOT_FOUND",
+        "field": "invoice.po_number",
+        "message": "PO number missing on invoice",
+        "evidence": {},
+        "suggestion": "Enter PO number or continue with override"
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "supplier.address",
+        "message": "Field confidence below threshold",
+        "evidence": {
+          "confidence": 0.637518584728241,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "supplier.name",
+        "message": "Field confidence below threshold",
+        "evidence": {
+          "confidence": 0.17303021252155304,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "invoice.currency",
+        "message": "Field confidence below threshold",
+        "evidence": {
+          "confidence": 0.5,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "line_items[1].description",
+        "message": "Line field confidence below threshold",
+        "evidence": {
+          "confidence": 0.7034475207328796,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "line_items[2].description",
+        "message": "Line field confidence below threshold",
+        "evidence": {
+          "confidence": 0.4056850075721741,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      },
+      {
+        "severity": "WARNING",
+        "code": "LOW_CONFIDENCE",
+        "field": "line_items[3].description",
+        "message": "Line field confidence below threshold",
+        "evidence": {
+          "confidence": 0.5504608750343323,
+          "threshold": 0.8
+        },
+        "suggestion": null
+      }
+    ],
+    "matching": {
+      "matched_lines": [],
+      "unmatched_invoice_lines": [],
+      "unmatched_po_lines": [],
+      "match_score": 0
+    },
+    "metrics": {
+      "line_sum": 75.22,
+      "net_amount": 0.0,
+      "vat_amount": 0.0,
+      "gross_amount": 97.25
+    }
+  },
+  "traces": [
+    {
+      "stage": "ingest",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:46:45.058531Z",
+      "ended_at": "2026-02-16T16:46:45.128076Z",
+      "duration_ms": 69,
+      "input_ref": null,
+      "output_ref": null,
+      "model_version": null,
+      "artifact_key": null,
+      "error": null,
+      "metadata": {
+        "document_id": "doc_4d33761df6",
+        "bytes": 38688
+      }
+    },
+    {
+      "stage": "preprocess",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:46:45.131001Z",
+      "ended_at": "2026-02-16T16:46:45.131003Z",
+      "duration_ms": 0,
+      "input_ref": null,
+      "output_ref": "preprocess:passthrough",
+      "model_version": null,
+      "artifact_key": null,
+      "error": null,
+      "metadata": {
+        "mode": "light_passthrough"
+      }
+    },
+    {
+      "stage": "extract",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:46:45.132381Z",
+      "ended_at": "2026-02-16T16:46:47.755725Z",
+      "duration_ms": 2623,
+      "input_ref": null,
+      "output_ref": null,
+      "model_version": "invoice_processor_v1",
+      "artifact_key": "artifacts/doc_4d33761df6/extract/rev1_raw.json",
+      "error": null,
+      "metadata": {}
+    },
+    {
+      "stage": "normalize",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:46:47.759063Z",
+      "ended_at": "2026-02-16T16:46:47.760504Z",
+      "duration_ms": 1,
+      "input_ref": null,
+      "output_ref": null,
+      "model_version": null,
+      "artifact_key": null,
+      "error": null,
+      "metadata": {
+        "line_count": 3
+      }
+    },
+    {
+      "stage": "validate",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:46:47.762668Z",
+      "ended_at": "2026-02-16T16:46:47.766227Z",
+      "duration_ms": 3,
+      "input_ref": null,
+      "output_ref": "status:REVIEW",
+      "model_version": null,
+      "artifact_key": null,
+      "error": null,
+      "metadata": {
+        "findings": 11
+      }
+    },
+    {
+      "stage": "export",
+      "status": "SUCCESS",
+      "started_at": "2026-02-16T16:51:34.930699Z",
+      "ended_at": "2026-02-16T16:51:34.934386Z",
+      "duration_ms": 3,
+      "input_ref": "document:doc_4d33761df6:rev2",
+      "output_ref": "export_version:1",
+      "model_version": null,
+      "artifact_key": null,
+      "error": null,
+      "metadata": {
+        "send_webhook": false,
+        "webhook_status": null
+      }
+    }
+  ],
+  "audits": [
+    {
+      "event_id": "audit_f7551b102539",
+      "revision": 1,
+      "actor": "demo_user",
+      "action": "SYSTEM_EXTRACTION",
+      "before": {
+        "extraction_result": {},
+        "validation_result": {},
+        "status": "PROCESSING"
+      },
+      "after": {
+        "extraction_result": {
+          "document_id": "doc_4d33761df6",
+          "document_type": {
+            "label": "SupplierInvoice",
+            "confidence": 0.9
+          },
+          "supplier": {
+            "address": {
+              "value": "1030 Wall Park,\nSavannah, GA 72201",
+              "confidence": 0.637518584728241,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.042016807943582535,
+                  0.0926365777850151,
+                  0.22521009668707848,
+                  0.04394299536943436
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "name": {
+              "value": "Olive",
+              "confidence": 0.17303021252155304,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.03025210089981556,
+                  0.022565320134162903,
+                  0.1831932794302702,
+                  0.03800475224852562
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "vat_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "tax_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "iban": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "invoice": {
+            "number": {
+              "value": "2205912",
+              "confidence": 0.9764352440834045,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7277311086654663,
+                  0.26603326201438904,
+                  0.09411764144897461,
+                  0.017814725637435913
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "date": {
+              "value": "2023-03-12",
+              "confidence": 0.9644920825958252,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7210084199905396,
+                  0.02850356325507164,
+                  0.10084033012390137,
+                  0.024940617382526398
+                ]
+              },
+              "normalized": "2023-12-03",
+              "derived": false
+            },
+            "currency": {
+              "value": "EUR",
+              "confidence": 0.5,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "po_number": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "payment_terms": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "customer_entity": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "totals": {
+            "vat_breakdown": [],
+            "gross_amount": {
+              "value": 97.25,
+              "confidence": 0.9855726361274719,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.8991596698760986,
+                  0.5914489030838013,
+                  0.05882352590560913,
+                  0.015439450740814209
+                ]
+              },
+              "normalized": 97.25,
+              "derived": false
+            },
+            "net_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "vat_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "line_items": [
+            {
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9824987649917603,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.42399048805236816,
+                    0.040336161851882935,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 28.71,
+                "confidence": 0.9345573782920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6554622054100037,
+                    0.42399048805236816,
+                    0.05378150939941406,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 28.71,
+                "confidence": 0.9327569603919983,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.8941176533699036,
+                    0.42636579275131226,
+                    0.05882352590560913,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "description": {
+                "value": "Fuel Recharge",
+                "confidence": 0.7034475207328796,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.21512605249881744,
+                    0.4228028357028961,
+                    0.16302521526813507,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "line_no": 1,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Soda cans",
+                "confidence": 0.4056850075721741,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2201680690050125,
+                    0.45961993932724,
+                    0.11596639454364777,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.978909969329834,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4941176474094391,
+                    0.4619952440261841,
+                    0.040336161851882935,
+                    0.01900237798690796
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 2.0,
+                "confidence": 0.933392345905304,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.653781533241272,
+                    0.4619952440261841,
+                    0.045378148555755615,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 2.0,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 12.0,
+                "confidence": 0.9199089407920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.9008403420448303,
+                    0.46318289637565613,
+                    0.05714285373687744,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 12.0,
+                "derived": false
+              },
+              "line_no": 2,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Oil refill",
+                "confidence": 0.5504608750343323,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2218487411737442,
+                    0.49643704295158386,
+                    0.08067227900028229,
+                    0.019002407789230347
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9794049263000488,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.4952494204044342,
+                    0.042016834020614624,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 34.51,
+                "confidence": 0.9312464594841003,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6521008610725403,
+                    0.49881234765052795,
+                    0.06218487024307251,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 34.51,
+                "confidence": 0.8930105566978455,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.902521014213562,
+                    0.49881234765052795,
+                    0.05714285373687744,
+                    0.016627103090286255
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_no": 3,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            }
+          ],
+          "model_info": {
+            "provider": "google_docai",
+            "version": "invoice_processor_v1"
+          },
+          "timestamps": {
+            "received_at": "2026-02-16T16:46:47.737762+00:00",
+            "processed_at": "2026-02-16T16:46:47.737762+00:00"
+          },
+          "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+          "validation": {
+            "status": "REVIEW",
+            "findings": [
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.net_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.vat_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "WARNING",
+                "code": "TOTALS_MISMATCH_LINES_NET",
+                "field": "totals.net_amount",
+                "message": "Sum of line net amounts does not match net total",
+                "evidence": {
+                  "line_sum": 75.22,
+                  "net_amount": 0.0
+                },
+                "suggestion": "Use auto-fix totals or correct line values"
+              },
+              {
+                "severity": "ERROR",
+                "code": "TOTALS_MISMATCH_GROSS",
+                "field": "totals.gross_amount",
+                "message": "net_amount + vat_amount does not match gross_amount",
+                "evidence": {
+                  "net_plus_vat": 0.0,
+                  "gross_amount": 97.25
+                },
+                "suggestion": "Correct totals before export or override with reason"
+              },
+              {
+                "severity": "WARNING",
+                "code": "PO_NOT_FOUND",
+                "field": "invoice.po_number",
+                "message": "PO number missing on invoice",
+                "evidence": {},
+                "suggestion": "Enter PO number or continue with override"
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.address",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.637518584728241,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.name",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.17303021252155304,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "invoice.currency",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[1].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.7034475207328796,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[2].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.4056850075721741,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[3].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5504608750343323,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              }
+            ],
+            "matching": {
+              "matched_lines": [],
+              "unmatched_invoice_lines": [],
+              "unmatched_po_lines": [],
+              "match_score": 0
+            },
+            "metrics": {
+              "line_sum": 75.22,
+              "net_amount": 0.0,
+              "vat_amount": 0.0,
+              "gross_amount": 97.25
+            }
+          }
+        },
+        "validation_result": {
+          "status": "REVIEW",
+          "findings": [
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.net_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.vat_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "WARNING",
+              "code": "TOTALS_MISMATCH_LINES_NET",
+              "field": "totals.net_amount",
+              "message": "Sum of line net amounts does not match net total",
+              "evidence": {
+                "line_sum": 75.22,
+                "net_amount": 0.0
+              },
+              "suggestion": "Use auto-fix totals or correct line values"
+            },
+            {
+              "severity": "ERROR",
+              "code": "TOTALS_MISMATCH_GROSS",
+              "field": "totals.gross_amount",
+              "message": "net_amount + vat_amount does not match gross_amount",
+              "evidence": {
+                "net_plus_vat": 0.0,
+                "gross_amount": 97.25
+              },
+              "suggestion": "Correct totals before export or override with reason"
+            },
+            {
+              "severity": "WARNING",
+              "code": "PO_NOT_FOUND",
+              "field": "invoice.po_number",
+              "message": "PO number missing on invoice",
+              "evidence": {},
+              "suggestion": "Enter PO number or continue with override"
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.address",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.637518584728241,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.name",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.17303021252155304,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "invoice.currency",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[1].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.7034475207328796,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[2].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.4056850075721741,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[3].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5504608750343323,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            }
+          ],
+          "matching": {
+            "matched_lines": [],
+            "unmatched_invoice_lines": [],
+            "unmatched_po_lines": [],
+            "match_score": 0
+          },
+          "metrics": {
+            "line_sum": 75.22,
+            "net_amount": 0.0,
+            "vat_amount": 0.0,
+            "gross_amount": 97.25
+          }
+        },
+        "status": "REVIEW"
+      },
+      "reason": null,
+      "created_at": "2026-02-16T16:46:47.770024Z"
+    },
+    {
+      "event_id": "audit_fcf814f35a01",
+      "revision": 1,
+      "actor": "demo_user",
+      "action": "FORCE_READY_OVERRIDE",
+      "before": {
+        "extraction_result": {
+          "document_id": "doc_4d33761df6",
+          "document_type": {
+            "label": "SupplierInvoice",
+            "confidence": 0.9
+          },
+          "supplier": {
+            "address": {
+              "value": "1030 Wall Park,\nSavannah, GA 72201",
+              "confidence": 0.637518584728241,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.042016807943582535,
+                  0.0926365777850151,
+                  0.22521009668707848,
+                  0.04394299536943436
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "name": {
+              "value": "Olive",
+              "confidence": 0.17303021252155304,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.03025210089981556,
+                  0.022565320134162903,
+                  0.1831932794302702,
+                  0.03800475224852562
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "vat_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "tax_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "iban": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "invoice": {
+            "number": {
+              "value": "2205912",
+              "confidence": 0.9764352440834045,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7277311086654663,
+                  0.26603326201438904,
+                  0.09411764144897461,
+                  0.017814725637435913
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "date": {
+              "value": "2023-03-12",
+              "confidence": 0.9644920825958252,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7210084199905396,
+                  0.02850356325507164,
+                  0.10084033012390137,
+                  0.024940617382526398
+                ]
+              },
+              "normalized": "2023-12-03",
+              "derived": false
+            },
+            "currency": {
+              "value": "EUR",
+              "confidence": 0.5,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "po_number": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "payment_terms": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "customer_entity": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "totals": {
+            "vat_breakdown": [],
+            "gross_amount": {
+              "value": 97.25,
+              "confidence": 0.9855726361274719,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.8991596698760986,
+                  0.5914489030838013,
+                  0.05882352590560913,
+                  0.015439450740814209
+                ]
+              },
+              "normalized": 97.25,
+              "derived": false
+            },
+            "net_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "vat_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "line_items": [
+            {
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9824987649917603,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.42399048805236816,
+                    0.040336161851882935,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 28.71,
+                "confidence": 0.9345573782920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6554622054100037,
+                    0.42399048805236816,
+                    0.05378150939941406,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 28.71,
+                "confidence": 0.9327569603919983,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.8941176533699036,
+                    0.42636579275131226,
+                    0.05882352590560913,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "description": {
+                "value": "Fuel Recharge",
+                "confidence": 0.7034475207328796,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.21512605249881744,
+                    0.4228028357028961,
+                    0.16302521526813507,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "line_no": 1,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Soda cans",
+                "confidence": 0.4056850075721741,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2201680690050125,
+                    0.45961993932724,
+                    0.11596639454364777,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.978909969329834,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4941176474094391,
+                    0.4619952440261841,
+                    0.040336161851882935,
+                    0.01900237798690796
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 2.0,
+                "confidence": 0.933392345905304,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.653781533241272,
+                    0.4619952440261841,
+                    0.045378148555755615,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 2.0,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 12.0,
+                "confidence": 0.9199089407920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.9008403420448303,
+                    0.46318289637565613,
+                    0.05714285373687744,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 12.0,
+                "derived": false
+              },
+              "line_no": 2,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Oil refill",
+                "confidence": 0.5504608750343323,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2218487411737442,
+                    0.49643704295158386,
+                    0.08067227900028229,
+                    0.019002407789230347
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9794049263000488,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.4952494204044342,
+                    0.042016834020614624,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 34.51,
+                "confidence": 0.9312464594841003,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6521008610725403,
+                    0.49881234765052795,
+                    0.06218487024307251,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 34.51,
+                "confidence": 0.8930105566978455,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.902521014213562,
+                    0.49881234765052795,
+                    0.05714285373687744,
+                    0.016627103090286255
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_no": 3,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            }
+          ],
+          "model_info": {
+            "provider": "google_docai",
+            "version": "invoice_processor_v1"
+          },
+          "timestamps": {
+            "received_at": "2026-02-16T16:46:47.737762+00:00",
+            "processed_at": "2026-02-16T16:46:47.737762+00:00"
+          },
+          "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+          "validation": {
+            "status": "REVIEW",
+            "findings": [
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.net_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.vat_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "WARNING",
+                "code": "TOTALS_MISMATCH_LINES_NET",
+                "field": "totals.net_amount",
+                "message": "Sum of line net amounts does not match net total",
+                "evidence": {
+                  "line_sum": 75.22,
+                  "net_amount": 0.0
+                },
+                "suggestion": "Use auto-fix totals or correct line values"
+              },
+              {
+                "severity": "ERROR",
+                "code": "TOTALS_MISMATCH_GROSS",
+                "field": "totals.gross_amount",
+                "message": "net_amount + vat_amount does not match gross_amount",
+                "evidence": {
+                  "net_plus_vat": 0.0,
+                  "gross_amount": 97.25
+                },
+                "suggestion": "Correct totals before export or override with reason"
+              },
+              {
+                "severity": "WARNING",
+                "code": "PO_NOT_FOUND",
+                "field": "invoice.po_number",
+                "message": "PO number missing on invoice",
+                "evidence": {},
+                "suggestion": "Enter PO number or continue with override"
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.address",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.637518584728241,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.name",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.17303021252155304,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "invoice.currency",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[1].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.7034475207328796,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[2].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.4056850075721741,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[3].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5504608750343323,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              }
+            ],
+            "matching": {
+              "matched_lines": [],
+              "unmatched_invoice_lines": [],
+              "unmatched_po_lines": [],
+              "match_score": 0
+            },
+            "metrics": {
+              "line_sum": 75.22,
+              "net_amount": 0.0,
+              "vat_amount": 0.0,
+              "gross_amount": 97.25
+            }
+          }
+        },
+        "validation_result": {
+          "status": "REVIEW",
+          "findings": [
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.net_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.vat_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "WARNING",
+              "code": "TOTALS_MISMATCH_LINES_NET",
+              "field": "totals.net_amount",
+              "message": "Sum of line net amounts does not match net total",
+              "evidence": {
+                "line_sum": 75.22,
+                "net_amount": 0.0
+              },
+              "suggestion": "Use auto-fix totals or correct line values"
+            },
+            {
+              "severity": "ERROR",
+              "code": "TOTALS_MISMATCH_GROSS",
+              "field": "totals.gross_amount",
+              "message": "net_amount + vat_amount does not match gross_amount",
+              "evidence": {
+                "net_plus_vat": 0.0,
+                "gross_amount": 97.25
+              },
+              "suggestion": "Correct totals before export or override with reason"
+            },
+            {
+              "severity": "WARNING",
+              "code": "PO_NOT_FOUND",
+              "field": "invoice.po_number",
+              "message": "PO number missing on invoice",
+              "evidence": {},
+              "suggestion": "Enter PO number or continue with override"
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.address",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.637518584728241,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.name",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.17303021252155304,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "invoice.currency",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[1].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.7034475207328796,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[2].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.4056850075721741,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[3].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5504608750343323,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            }
+          ],
+          "matching": {
+            "matched_lines": [],
+            "unmatched_invoice_lines": [],
+            "unmatched_po_lines": [],
+            "match_score": 0
+          },
+          "metrics": {
+            "line_sum": 75.22,
+            "net_amount": 0.0,
+            "vat_amount": 0.0,
+            "gross_amount": 97.25
+          }
+        },
+        "status": "REVIEW"
+      },
+      "after": {
+        "extraction_result": {
+          "document_id": "doc_4d33761df6",
+          "document_type": {
+            "label": "SupplierInvoice",
+            "confidence": 0.9
+          },
+          "supplier": {
+            "address": {
+              "value": "1030 Wall Park,\nSavannah, GA 72201",
+              "confidence": 0.637518584728241,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.042016807943582535,
+                  0.0926365777850151,
+                  0.22521009668707848,
+                  0.04394299536943436
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "name": {
+              "value": "Olive",
+              "confidence": 0.17303021252155304,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.03025210089981556,
+                  0.022565320134162903,
+                  0.1831932794302702,
+                  0.03800475224852562
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "vat_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "tax_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "iban": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "invoice": {
+            "number": {
+              "value": "2205912",
+              "confidence": 0.9764352440834045,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7277311086654663,
+                  0.26603326201438904,
+                  0.09411764144897461,
+                  0.017814725637435913
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "date": {
+              "value": "2023-03-12",
+              "confidence": 0.9644920825958252,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7210084199905396,
+                  0.02850356325507164,
+                  0.10084033012390137,
+                  0.024940617382526398
+                ]
+              },
+              "normalized": "2023-12-03",
+              "derived": false
+            },
+            "currency": {
+              "value": "EUR",
+              "confidence": 0.5,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "po_number": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "payment_terms": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "customer_entity": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "totals": {
+            "vat_breakdown": [],
+            "gross_amount": {
+              "value": 97.25,
+              "confidence": 0.9855726361274719,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.8991596698760986,
+                  0.5914489030838013,
+                  0.05882352590560913,
+                  0.015439450740814209
+                ]
+              },
+              "normalized": 97.25,
+              "derived": false
+            },
+            "net_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "vat_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "line_items": [
+            {
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9824987649917603,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.42399048805236816,
+                    0.040336161851882935,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 28.71,
+                "confidence": 0.9345573782920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6554622054100037,
+                    0.42399048805236816,
+                    0.05378150939941406,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 28.71,
+                "confidence": 0.9327569603919983,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.8941176533699036,
+                    0.42636579275131226,
+                    0.05882352590560913,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "description": {
+                "value": "Fuel Recharge",
+                "confidence": 0.7034475207328796,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.21512605249881744,
+                    0.4228028357028961,
+                    0.16302521526813507,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "line_no": 1,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Soda cans",
+                "confidence": 0.4056850075721741,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2201680690050125,
+                    0.45961993932724,
+                    0.11596639454364777,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.978909969329834,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4941176474094391,
+                    0.4619952440261841,
+                    0.040336161851882935,
+                    0.01900237798690796
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 2.0,
+                "confidence": 0.933392345905304,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.653781533241272,
+                    0.4619952440261841,
+                    0.045378148555755615,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 2.0,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 12.0,
+                "confidence": 0.9199089407920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.9008403420448303,
+                    0.46318289637565613,
+                    0.05714285373687744,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 12.0,
+                "derived": false
+              },
+              "line_no": 2,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Oil refill",
+                "confidence": 0.5504608750343323,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2218487411737442,
+                    0.49643704295158386,
+                    0.08067227900028229,
+                    0.019002407789230347
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9794049263000488,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.4952494204044342,
+                    0.042016834020614624,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 34.51,
+                "confidence": 0.9312464594841003,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6521008610725403,
+                    0.49881234765052795,
+                    0.06218487024307251,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 34.51,
+                "confidence": 0.8930105566978455,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.902521014213562,
+                    0.49881234765052795,
+                    0.05714285373687744,
+                    0.016627103090286255
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_no": 3,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            }
+          ],
+          "model_info": {
+            "provider": "google_docai",
+            "version": "invoice_processor_v1"
+          },
+          "timestamps": {
+            "received_at": "2026-02-16T16:46:47.737762+00:00",
+            "processed_at": "2026-02-16T16:46:47.737762+00:00"
+          },
+          "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+          "validation": {
+            "status": "REVIEW",
+            "findings": [
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.net_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.vat_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "WARNING",
+                "code": "TOTALS_MISMATCH_LINES_NET",
+                "field": "totals.net_amount",
+                "message": "Sum of line net amounts does not match net total",
+                "evidence": {
+                  "line_sum": 75.22,
+                  "net_amount": 0.0
+                },
+                "suggestion": "Use auto-fix totals or correct line values"
+              },
+              {
+                "severity": "ERROR",
+                "code": "TOTALS_MISMATCH_GROSS",
+                "field": "totals.gross_amount",
+                "message": "net_amount + vat_amount does not match gross_amount",
+                "evidence": {
+                  "net_plus_vat": 0.0,
+                  "gross_amount": 97.25
+                },
+                "suggestion": "Correct totals before export or override with reason"
+              },
+              {
+                "severity": "WARNING",
+                "code": "PO_NOT_FOUND",
+                "field": "invoice.po_number",
+                "message": "PO number missing on invoice",
+                "evidence": {},
+                "suggestion": "Enter PO number or continue with override"
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.address",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.637518584728241,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.name",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.17303021252155304,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "invoice.currency",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[1].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.7034475207328796,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[2].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.4056850075721741,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[3].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5504608750343323,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              }
+            ],
+            "matching": {
+              "matched_lines": [],
+              "unmatched_invoice_lines": [],
+              "unmatched_po_lines": [],
+              "match_score": 0
+            },
+            "metrics": {
+              "line_sum": 75.22,
+              "net_amount": 0.0,
+              "vat_amount": 0.0,
+              "gross_amount": 97.25
+            }
+          }
+        },
+        "validation_result": {
+          "status": "REVIEW",
+          "findings": [
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.net_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.vat_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "WARNING",
+              "code": "TOTALS_MISMATCH_LINES_NET",
+              "field": "totals.net_amount",
+              "message": "Sum of line net amounts does not match net total",
+              "evidence": {
+                "line_sum": 75.22,
+                "net_amount": 0.0
+              },
+              "suggestion": "Use auto-fix totals or correct line values"
+            },
+            {
+              "severity": "ERROR",
+              "code": "TOTALS_MISMATCH_GROSS",
+              "field": "totals.gross_amount",
+              "message": "net_amount + vat_amount does not match gross_amount",
+              "evidence": {
+                "net_plus_vat": 0.0,
+                "gross_amount": 97.25
+              },
+              "suggestion": "Correct totals before export or override with reason"
+            },
+            {
+              "severity": "WARNING",
+              "code": "PO_NOT_FOUND",
+              "field": "invoice.po_number",
+              "message": "PO number missing on invoice",
+              "evidence": {},
+              "suggestion": "Enter PO number or continue with override"
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.address",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.637518584728241,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.name",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.17303021252155304,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "invoice.currency",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[1].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.7034475207328796,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[2].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.4056850075721741,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[3].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5504608750343323,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            }
+          ],
+          "matching": {
+            "matched_lines": [],
+            "unmatched_invoice_lines": [],
+            "unmatched_po_lines": [],
+            "match_score": 0
+          },
+          "metrics": {
+            "line_sum": 75.22,
+            "net_amount": 0.0,
+            "vat_amount": 0.0,
+            "gross_amount": 97.25
+          }
+        },
+        "status": "READY"
+      },
+      "reason": "verification override",
+      "created_at": "2026-02-16T16:51:34.901824Z"
+    },
+    {
+      "event_id": "audit_8d61bd920939",
+      "revision": 2,
+      "actor": "demo_user",
+      "action": "REVALIDATE",
+      "before": {
+        "extraction_result": {
+          "document_id": "doc_4d33761df6",
+          "document_type": {
+            "label": "SupplierInvoice",
+            "confidence": 0.9
+          },
+          "supplier": {
+            "address": {
+              "value": "1030 Wall Park,\nSavannah, GA 72201",
+              "confidence": 0.637518584728241,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.042016807943582535,
+                  0.0926365777850151,
+                  0.22521009668707848,
+                  0.04394299536943436
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "name": {
+              "value": "Olive",
+              "confidence": 0.17303021252155304,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.03025210089981556,
+                  0.022565320134162903,
+                  0.1831932794302702,
+                  0.03800475224852562
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "vat_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "tax_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "iban": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "invoice": {
+            "number": {
+              "value": "2205912",
+              "confidence": 0.9764352440834045,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7277311086654663,
+                  0.26603326201438904,
+                  0.09411764144897461,
+                  0.017814725637435913
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "date": {
+              "value": "2023-03-12",
+              "confidence": 0.9644920825958252,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7210084199905396,
+                  0.02850356325507164,
+                  0.10084033012390137,
+                  0.024940617382526398
+                ]
+              },
+              "normalized": "2023-12-03",
+              "derived": false
+            },
+            "currency": {
+              "value": "EUR",
+              "confidence": 0.5,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "po_number": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "payment_terms": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "customer_entity": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "totals": {
+            "vat_breakdown": [],
+            "gross_amount": {
+              "value": 97.25,
+              "confidence": 0.9855726361274719,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.8991596698760986,
+                  0.5914489030838013,
+                  0.05882352590560913,
+                  0.015439450740814209
+                ]
+              },
+              "normalized": 97.25,
+              "derived": false
+            },
+            "net_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "vat_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "line_items": [
+            {
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9824987649917603,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.42399048805236816,
+                    0.040336161851882935,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 28.71,
+                "confidence": 0.9345573782920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6554622054100037,
+                    0.42399048805236816,
+                    0.05378150939941406,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 28.71,
+                "confidence": 0.9327569603919983,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.8941176533699036,
+                    0.42636579275131226,
+                    0.05882352590560913,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "description": {
+                "value": "Fuel Recharge",
+                "confidence": 0.7034475207328796,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.21512605249881744,
+                    0.4228028357028961,
+                    0.16302521526813507,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "line_no": 1,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Soda cans",
+                "confidence": 0.4056850075721741,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2201680690050125,
+                    0.45961993932724,
+                    0.11596639454364777,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.978909969329834,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4941176474094391,
+                    0.4619952440261841,
+                    0.040336161851882935,
+                    0.01900237798690796
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 2.0,
+                "confidence": 0.933392345905304,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.653781533241272,
+                    0.4619952440261841,
+                    0.045378148555755615,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 2.0,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 12.0,
+                "confidence": 0.9199089407920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.9008403420448303,
+                    0.46318289637565613,
+                    0.05714285373687744,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 12.0,
+                "derived": false
+              },
+              "line_no": 2,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Oil refill",
+                "confidence": 0.5504608750343323,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2218487411737442,
+                    0.49643704295158386,
+                    0.08067227900028229,
+                    0.019002407789230347
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9794049263000488,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.4952494204044342,
+                    0.042016834020614624,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 34.51,
+                "confidence": 0.9312464594841003,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6521008610725403,
+                    0.49881234765052795,
+                    0.06218487024307251,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 34.51,
+                "confidence": 0.8930105566978455,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.902521014213562,
+                    0.49881234765052795,
+                    0.05714285373687744,
+                    0.016627103090286255
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_no": 3,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            }
+          ],
+          "model_info": {
+            "provider": "google_docai",
+            "version": "invoice_processor_v1"
+          },
+          "timestamps": {
+            "received_at": "2026-02-16T16:46:47.737762+00:00",
+            "processed_at": "2026-02-16T16:46:47.737762+00:00"
+          },
+          "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+          "validation": {
+            "status": "REVIEW",
+            "findings": [
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.net_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.vat_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "WARNING",
+                "code": "TOTALS_MISMATCH_LINES_NET",
+                "field": "totals.net_amount",
+                "message": "Sum of line net amounts does not match net total",
+                "evidence": {
+                  "line_sum": 75.22,
+                  "net_amount": 0.0
+                },
+                "suggestion": "Use auto-fix totals or correct line values"
+              },
+              {
+                "severity": "ERROR",
+                "code": "TOTALS_MISMATCH_GROSS",
+                "field": "totals.gross_amount",
+                "message": "net_amount + vat_amount does not match gross_amount",
+                "evidence": {
+                  "net_plus_vat": 0.0,
+                  "gross_amount": 97.25
+                },
+                "suggestion": "Correct totals before export or override with reason"
+              },
+              {
+                "severity": "WARNING",
+                "code": "PO_NOT_FOUND",
+                "field": "invoice.po_number",
+                "message": "PO number missing on invoice",
+                "evidence": {},
+                "suggestion": "Enter PO number or continue with override"
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.address",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.637518584728241,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.name",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.17303021252155304,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "invoice.currency",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[1].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.7034475207328796,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[2].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.4056850075721741,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[3].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5504608750343323,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              }
+            ],
+            "matching": {
+              "matched_lines": [],
+              "unmatched_invoice_lines": [],
+              "unmatched_po_lines": [],
+              "match_score": 0
+            },
+            "metrics": {
+              "line_sum": 75.22,
+              "net_amount": 0.0,
+              "vat_amount": 0.0,
+              "gross_amount": 97.25
+            }
+          }
+        },
+        "validation_result": {
+          "status": "REVIEW",
+          "findings": [
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.net_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.vat_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "WARNING",
+              "code": "TOTALS_MISMATCH_LINES_NET",
+              "field": "totals.net_amount",
+              "message": "Sum of line net amounts does not match net total",
+              "evidence": {
+                "line_sum": 75.22,
+                "net_amount": 0.0
+              },
+              "suggestion": "Use auto-fix totals or correct line values"
+            },
+            {
+              "severity": "ERROR",
+              "code": "TOTALS_MISMATCH_GROSS",
+              "field": "totals.gross_amount",
+              "message": "net_amount + vat_amount does not match gross_amount",
+              "evidence": {
+                "net_plus_vat": 0.0,
+                "gross_amount": 97.25
+              },
+              "suggestion": "Correct totals before export or override with reason"
+            },
+            {
+              "severity": "WARNING",
+              "code": "PO_NOT_FOUND",
+              "field": "invoice.po_number",
+              "message": "PO number missing on invoice",
+              "evidence": {},
+              "suggestion": "Enter PO number or continue with override"
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.address",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.637518584728241,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.name",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.17303021252155304,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "invoice.currency",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[1].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.7034475207328796,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[2].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.4056850075721741,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[3].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5504608750343323,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            }
+          ],
+          "matching": {
+            "matched_lines": [],
+            "unmatched_invoice_lines": [],
+            "unmatched_po_lines": [],
+            "match_score": 0
+          },
+          "metrics": {
+            "line_sum": 75.22,
+            "net_amount": 0.0,
+            "vat_amount": 0.0,
+            "gross_amount": 97.25
+          }
+        },
+        "status": "REVIEW"
+      },
+      "after": {
+        "extraction_result": {
+          "document_id": "doc_4d33761df6",
+          "document_type": {
+            "label": "SupplierInvoice",
+            "confidence": 0.9
+          },
+          "supplier": {
+            "address": {
+              "value": "1030 Wall Park,\nSavannah, GA 72201",
+              "confidence": 0.637518584728241,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.042016807943582535,
+                  0.0926365777850151,
+                  0.22521009668707848,
+                  0.04394299536943436
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "name": {
+              "value": "Olive",
+              "confidence": 0.17303021252155304,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.03025210089981556,
+                  0.022565320134162903,
+                  0.1831932794302702,
+                  0.03800475224852562
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "vat_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "tax_id": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "iban": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "invoice": {
+            "number": {
+              "value": "2205912",
+              "confidence": 0.9764352440834045,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7277311086654663,
+                  0.26603326201438904,
+                  0.09411764144897461,
+                  0.017814725637435913
+                ]
+              },
+              "normalized": null,
+              "derived": false
+            },
+            "date": {
+              "value": "2023-03-12",
+              "confidence": 0.9644920825958252,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.7210084199905396,
+                  0.02850356325507164,
+                  0.10084033012390137,
+                  0.024940617382526398
+                ]
+              },
+              "normalized": "2023-12-03",
+              "derived": false
+            },
+            "currency": {
+              "value": "EUR",
+              "confidence": 0.5,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "po_number": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "payment_terms": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "customer_entity": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "totals": {
+            "vat_breakdown": [],
+            "gross_amount": {
+              "value": 97.25,
+              "confidence": 0.9855726361274719,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  0.8991596698760986,
+                  0.5914489030838013,
+                  0.05882352590560913,
+                  0.015439450740814209
+                ]
+              },
+              "normalized": 97.25,
+              "derived": false
+            },
+            "net_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            },
+            "vat_amount": {
+              "value": null,
+              "confidence": null,
+              "source": null,
+              "normalized": null,
+              "derived": false
+            }
+          },
+          "line_items": [
+            {
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9824987649917603,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.42399048805236816,
+                    0.040336161851882935,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 28.71,
+                "confidence": 0.9345573782920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6554622054100037,
+                    0.42399048805236816,
+                    0.05378150939941406,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 28.71,
+                "confidence": 0.9327569603919983,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.8941176533699036,
+                    0.42636579275131226,
+                    0.05882352590560913,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 28.71,
+                "derived": false
+              },
+              "description": {
+                "value": "Fuel Recharge",
+                "confidence": 0.7034475207328796,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.21512605249881744,
+                    0.4228028357028961,
+                    0.16302521526813507,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "line_no": 1,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Soda cans",
+                "confidence": 0.4056850075721741,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2201680690050125,
+                    0.45961993932724,
+                    0.11596639454364777,
+                    0.02494063973426819
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.978909969329834,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4941176474094391,
+                    0.4619952440261841,
+                    0.040336161851882935,
+                    0.01900237798690796
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 2.0,
+                "confidence": 0.933392345905304,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.653781533241272,
+                    0.4619952440261841,
+                    0.045378148555755615,
+                    0.016627073287963867
+                  ]
+                },
+                "normalized": 2.0,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 12.0,
+                "confidence": 0.9199089407920837,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.9008403420448303,
+                    0.46318289637565613,
+                    0.05714285373687744,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 12.0,
+                "derived": false
+              },
+              "line_no": 2,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            },
+            {
+              "description": {
+                "value": "Oil refill",
+                "confidence": 0.5504608750343323,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.2218487411737442,
+                    0.49643704295158386,
+                    0.08067227900028229,
+                    0.019002407789230347
+                  ]
+                },
+                "normalized": null,
+                "derived": false
+              },
+              "quantity": {
+                "value": 1.0,
+                "confidence": 0.9794049263000488,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.4924369752407074,
+                    0.4952494204044342,
+                    0.042016834020614624,
+                    0.020190030336380005
+                  ]
+                },
+                "normalized": 1.0,
+                "derived": false
+              },
+              "unit_price": {
+                "value": 34.51,
+                "confidence": 0.9312464594841003,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.6521008610725403,
+                    0.49881234765052795,
+                    0.06218487024307251,
+                    0.015439420938491821
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_net_amount": {
+                "value": 34.51,
+                "confidence": 0.8930105566978455,
+                "source": {
+                  "page": 1,
+                  "bbox": [
+                    0.902521014213562,
+                    0.49881234765052795,
+                    0.05714285373687744,
+                    0.016627103090286255
+                  ]
+                },
+                "normalized": 34.51,
+                "derived": false
+              },
+              "line_no": 3,
+              "item_code": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "uom": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "vat_rate": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              },
+              "delivery_note_ref": {
+                "value": null,
+                "confidence": null,
+                "source": null,
+                "normalized": null,
+                "derived": false
+              }
+            }
+          ],
+          "model_info": {
+            "provider": "google_docai",
+            "version": "invoice_processor_v1"
+          },
+          "timestamps": {
+            "received_at": "2026-02-16T16:46:47.737762+00:00",
+            "processed_at": "2026-02-16T16:46:47.737762+00:00"
+          },
+          "raw_text": "Olive\nDate 03/12/23\nService Period December\n1030 Wall Park,\nSavannah, GA 72201\nFor service & billing call\n(800) 812-8003\nService address\n1002 Hill View Avenue\nSavannah, GA 72201\nCustomer#\n90037168\nAccess Code\n2005891\n2205912\nInvoice #\nInvoice Total\nDue Date\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n97.5\n3/01/24\nDate\nDescription\nQty\nPrice\nTotal\n03/12/23\n1.00\n28.71\n28.71\n03/12/23\nFuel Recharge\nSoda cans\nOil refill\n1.00\n2.00\n12.00\n03/12/23\n1.00\n34.51\n34.51\nTaxes\n22.03\nTotal\n97.25\nDate\nCustomer number\nInvoice\nInvoice Amt\nDue Date\n03/12/23\n90037168\n2205912\n97.5\n3/01/24\nOlive\n1030 Wall Park,\nSavannah, GA 72201\nJonah C\n1002 Hill View Avenue\nSavannah, GA 72201\n56669202689912\n",
+          "validation": {
+            "status": "REVIEW",
+            "findings": [
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.net_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "ERROR",
+                "code": "MISSING_REQUIRED",
+                "field": "totals.vat_amount",
+                "message": "Required field missing",
+                "evidence": {},
+                "suggestion": "Fill this field before export"
+              },
+              {
+                "severity": "WARNING",
+                "code": "TOTALS_MISMATCH_LINES_NET",
+                "field": "totals.net_amount",
+                "message": "Sum of line net amounts does not match net total",
+                "evidence": {
+                  "line_sum": 75.22,
+                  "net_amount": 0.0
+                },
+                "suggestion": "Use auto-fix totals or correct line values"
+              },
+              {
+                "severity": "ERROR",
+                "code": "TOTALS_MISMATCH_GROSS",
+                "field": "totals.gross_amount",
+                "message": "net_amount + vat_amount does not match gross_amount",
+                "evidence": {
+                  "net_plus_vat": 0.0,
+                  "gross_amount": 97.25
+                },
+                "suggestion": "Correct totals before export or override with reason"
+              },
+              {
+                "severity": "WARNING",
+                "code": "PO_NOT_FOUND",
+                "field": "invoice.po_number",
+                "message": "PO number missing on invoice",
+                "evidence": {},
+                "suggestion": "Enter PO number or continue with override"
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.address",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.637518584728241,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "supplier.name",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.17303021252155304,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "invoice.currency",
+                "message": "Field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[1].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.7034475207328796,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[2].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.4056850075721741,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              },
+              {
+                "severity": "WARNING",
+                "code": "LOW_CONFIDENCE",
+                "field": "line_items[3].description",
+                "message": "Line field confidence below threshold",
+                "evidence": {
+                  "confidence": 0.5504608750343323,
+                  "threshold": 0.8
+                },
+                "suggestion": null
+              }
+            ],
+            "matching": {
+              "matched_lines": [],
+              "unmatched_invoice_lines": [],
+              "unmatched_po_lines": [],
+              "match_score": 0
+            },
+            "metrics": {
+              "line_sum": 75.22,
+              "net_amount": 0.0,
+              "vat_amount": 0.0,
+              "gross_amount": 97.25
+            }
+          }
+        },
+        "validation_result": {
+          "status": "REVIEW",
+          "findings": [
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.net_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "ERROR",
+              "code": "MISSING_REQUIRED",
+              "field": "totals.vat_amount",
+              "message": "Required field missing",
+              "evidence": {},
+              "suggestion": "Fill this field before export"
+            },
+            {
+              "severity": "WARNING",
+              "code": "TOTALS_MISMATCH_LINES_NET",
+              "field": "totals.net_amount",
+              "message": "Sum of line net amounts does not match net total",
+              "evidence": {
+                "line_sum": 75.22,
+                "net_amount": 0.0
+              },
+              "suggestion": "Use auto-fix totals or correct line values"
+            },
+            {
+              "severity": "ERROR",
+              "code": "TOTALS_MISMATCH_GROSS",
+              "field": "totals.gross_amount",
+              "message": "net_amount + vat_amount does not match gross_amount",
+              "evidence": {
+                "net_plus_vat": 0.0,
+                "gross_amount": 97.25
+              },
+              "suggestion": "Correct totals before export or override with reason"
+            },
+            {
+              "severity": "WARNING",
+              "code": "PO_NOT_FOUND",
+              "field": "invoice.po_number",
+              "message": "PO number missing on invoice",
+              "evidence": {},
+              "suggestion": "Enter PO number or continue with override"
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.address",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.637518584728241,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "supplier.name",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.17303021252155304,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "invoice.currency",
+              "message": "Field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[1].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.7034475207328796,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[2].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.4056850075721741,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            },
+            {
+              "severity": "WARNING",
+              "code": "LOW_CONFIDENCE",
+              "field": "line_items[3].description",
+              "message": "Line field confidence below threshold",
+              "evidence": {
+                "confidence": 0.5504608750343323,
+                "threshold": 0.8
+              },
+              "suggestion": null
+            }
+          ],
+          "matching": {
+            "matched_lines": [],
+            "unmatched_invoice_lines": [],
+            "unmatched_po_lines": [],
+            "match_score": 0
+          },
+          "metrics": {
+            "line_sum": 75.22,
+            "net_amount": 0.0,
+            "vat_amount": 0.0,
+            "gross_amount": 97.25
+          }
+        },
+        "status": "READY"
+      },
+      "reason": "verification override",
+      "created_at": "2026-02-16T16:51:34.905088Z"
+    },
+    {
+      "event_id": "audit_0ff9de3d56bb",
+      "revision": 2,
+      "actor": "demo_user",
+      "action": "EXPORT",
+      "before": {
+        "status": "READY"
+      },
+      "after": {
+        "status": "EXPORTED",
+        "export_version": 1
+      },
+      "reason": "manual export",
+      "created_at": "2026-02-16T16:51:34.940009Z"
+    }
+  ],
+  "exports": [
+    {
+      "export_version": 1,
+      "idempotency_key": "doc_4d33761df6:rev2",
+      "payload_hash": "3f1384e0866c027e4443c61124e5ff0ad4651a3a12b2ea20de35a0b98e5ff9b4",
+      "payload": {
+        "vendor_id": "unknown",
+        "header": {
+          "supplier_name": "Olive",
+          "supplier_vat_id": null,
+          "invoice_number": "2205912",
+          "invoice_date": "2023-12-03",
+          "currency": "EUR",
+          "po_number": null,
+          "gross_amount": 97.25,
+          "net_amount": null,
+          "vat_amount": null
+        },
+        "accounting_lines": [
+          {
+            "line_no": 1,
+            "item_code": null,
+            "description": "Fuel Recharge",
+            "quantity": 1.0,
+            "uom": null,
+            "unit_price": 28.71,
+            "line_net_amount": 28.71,
+            "account_code": "6000"
+          },
+          {
+            "line_no": 2,
+            "item_code": null,
+            "description": "Soda cans",
+            "quantity": 1.0,
+            "uom": null,
+            "unit_price": 2.0,
+            "line_net_amount": 12.0,
+            "account_code": "6000"
+          },
+          {
+            "line_no": 3,
+            "item_code": null,
+            "description": "Oil refill",
+            "quantity": 1.0,
+            "uom": null,
+            "unit_price": 34.51,
+            "line_net_amount": 34.51,
+            "account_code": "6000"
+          }
+        ],
+        "vat_lines": [
+          {
+            "rate": null,
+            "taxable": null,
+            "vat": null
+          }
+        ],
+        "references": {
+          "document_id": "doc_4d33761df6",
+          "revision": 2
+        },
+        "attachments": {
+          "storage_key": "documents/doc_4d33761df6/original/what-is-OCR-for-AP.png",
+          "filename": "what-is-OCR-for-AP.png",
+          "mime_type": "image/png"
+        }
+      },
+      "webhook_status": null,
+      "response_body": null,
+      "webhook_url": null,
+      "exported_at": "2026-02-16T16:51:34.932508Z"
+    }
+  ]
+}

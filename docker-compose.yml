@@ -1,0 +1,125 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: invoice
+      POSTGRES_PASSWORD: invoice
+      POSTGRES_DB: invoice_ocr
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  minio:
+    image: minio/minio:RELEASE.2025-07-23T15-54-02Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+
+  minio-init:
+    image: minio/mc:RELEASE.2025-07-21T05-28-08Z
+    depends_on:
+      - minio
+    entrypoint: >
+      /bin/sh -c "
+      sleep 3;
+      mc alias set local http://minio:9000 minioadmin minioadmin;
+      mc mb -p local/invoice-docs || true;
+      mc anonymous set private local/invoice-docs || true;
+      "
+
+  api:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://invoice:invoice@postgres:5432/invoice_ocr
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_BACKEND: minio
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MINIO_BUCKET: invoice-docs
+      MINIO_SECURE: "false"
+      EXTRACTOR_PROVIDER: ${EXTRACTOR_PROVIDER:-mock}
+      GOOGLE_PROJECT_ID: ${GOOGLE_PROJECT_ID:-}
+      GOOGLE_LOCATION: ${GOOGLE_LOCATION:-eu}
+      GOOGLE_PROCESSOR_ID: ${GOOGLE_PROCESSOR_ID:-}
+      GOOGLE_APPLICATION_CREDENTIALS: ${GOOGLE_APPLICATION_CREDENTIALS:-}
+      WEBHOOK_DEFAULT_URL: http://erp_stub:8010/webhook/erp-post
+      TRACE_ENABLED: "true"
+      TRACE_LEVEL: full
+      RAW_ARTIFACTS_ENABLED: "true"
+      LOW_CONF_THRESHOLD: "0.8"
+      FUZZY_MATCH_THRESHOLD: "0.8"
+    depends_on:
+      - postgres
+      - redis
+      - minio
+      - minio-init
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./secrets:/run/secrets:ro
+      - ${HOME}/.config/gcloud:/root/.config/gcloud:ro
+
+  worker:
+    build:
+      context: ./backend
+    command: ["python", "worker.py"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://invoice:invoice@postgres:5432/invoice_ocr
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_BACKEND: minio
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MINIO_BUCKET: invoice-docs
+      MINIO_SECURE: "false"
+      EXTRACTOR_PROVIDER: ${EXTRACTOR_PROVIDER:-mock}
+      GOOGLE_PROJECT_ID: ${GOOGLE_PROJECT_ID:-}
+      GOOGLE_LOCATION: ${GOOGLE_LOCATION:-eu}
+      GOOGLE_PROCESSOR_ID: ${GOOGLE_PROCESSOR_ID:-}
+      GOOGLE_APPLICATION_CREDENTIALS: ${GOOGLE_APPLICATION_CREDENTIALS:-}
+      WEBHOOK_DEFAULT_URL: http://erp_stub:8010/webhook/erp-post
+      TRACE_ENABLED: "true"
+      TRACE_LEVEL: full
+      RAW_ARTIFACTS_ENABLED: "true"
+      LOW_CONF_THRESHOLD: "0.8"
+      FUZZY_MATCH_THRESHOLD: "0.8"
+    depends_on:
+      - api
+    volumes:
+      - ./secrets:/run/secrets:ro
+      - ${HOME}/.config/gcloud:/root/.config/gcloud:ro
+
+  erp_stub:
+    build:
+      context: ./erp_stub
+    ports:
+      - "8010:8010"
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000
+    depends_on:
+      - api
+    ports:
+      - "5174:5173"
+
+volumes:
+  postgres_data:
+  minio_data:

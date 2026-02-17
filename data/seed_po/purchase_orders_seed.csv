@@ -1,0 +1,7 @@
+po_number,supplier_name,supplier_vat_id,currency,total_amount,line_no,item_code,description,quantity,uom,unit_price,line_amount
+PO-77821,ACME SRL,IT01234567890,EUR,1513.41,1,KRA2424,Chiave dinamometrica professionale,2,PZ,310.00,620.00
+PO-77821,ACME SRL,IT01234567890,EUR,1513.41,2,KRA2511,Set bussole metriche,3,PZ,206.83,620.49
+PO-1142,Beta Tools GmbH,DE123456789,EUR,480.00,1,BET-01,Trapano industriale,2,PZ,120.00,240.00
+PO-1142,Beta Tools GmbH,DE123456789,EUR,480.00,2,BET-02,Disco taglio metallo,6,PZ,40.00,240.00
+PO-US-99,Northwind Supplies Inc,,USD,950.00,1,NW-DRILL,Power Drill Set,5,EA,90.00,450.00
+PO-US-99,Northwind Supplies Inc,,USD,950.00,2,NW-BITS,Bit Kit,10,EA,50.00,500.00

@@ -1,0 +1,16 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.0.43
+psycopg[binary]==3.2.9
+pydantic-settings==2.10.1
+python-multipart==0.0.20
+boto3==1.40.24
+redis==6.4.0
+rq==2.5.0
+rapidfuzz==3.14.0
+google-cloud-documentai==3.6.0
+Pillow==11.3.0
+pypdf==5.9.0
+python-dateutil==2.9.0.post0
+httpx==0.28.1
+orjson==3.11.2
